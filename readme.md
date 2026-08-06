@@ -63,7 +63,13 @@ Stages changes so they will be included in the next commit.
 
 ```bash
 git add readme.md
-`````````````````````
+
+### git commit
+Saves staged changes to the repository history with a message.
+
+```bash
+git commit -m "Add chmod command"
+````````````````````````
 By Oseghale Akhimien
 
 
