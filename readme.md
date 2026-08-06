@@ -37,12 +37,22 @@ Deletes files permanently. The -r flag deletes a directory and everything inside
 
 ```bash
 rm -r old_project/
+
 ### chmod
 Changes file permissions. Read is 4, write is 2, execute is 1, added per owner, group, and others.
 
 ```bash
 chmod 755 script.sh
-````````````
+
+## Git Commands
+
+### git init
+Creates a new Git repository in the current directory.
+
+```bash
+git init
+```````````````
 By Oseghale Akhimien
+
 
 
