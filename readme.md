@@ -82,6 +82,12 @@ Switches branches. The -b flag creates and switches in one step.
 ```bash
 git checkout -b feature-notes
 ``````````````````````````````
+### git merge
+Brings another branch into the branch you are currently on.
+
+```bash
+git merge --no-ff feature-notes
+```
 By Oseghale Akhimien
 
 
