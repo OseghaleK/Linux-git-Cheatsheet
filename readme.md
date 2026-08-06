@@ -51,8 +51,15 @@ Creates a new Git repository in the current directory.
 
 ```bash
 git init
-```````````````
+
+### git status
+Shows which files are modified, staged, and untracked.
+
+```bash
+git status
+``````````````````
 By Oseghale Akhimien
+
 
 
 
