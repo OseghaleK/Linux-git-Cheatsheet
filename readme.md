@@ -31,6 +31,13 @@ Moves a file, and because renaming is the same operation, it also renames files.
 
 ```bash
 mv oldname.txt newname.txt
-``````
+
+### rm
+Deletes files permanently. The -r flag deletes a directory and everything inside it.
+
+```bash
+rm -r old_project/
+`````````
 By Oseghale Akhimien
+
 
