@@ -20,5 +20,10 @@ Creates a directory. The -p flag creates missing parent folders.
 ```bash
 mkdir -p projects/linux/notes
 ```
+### cp
+Copies a file. The -r flag is required to copy a directory.
 
+```bash
+cp notes.txt backup.txt
+```
 By Oseghale Akhimien
