@@ -25,5 +25,12 @@ Copies a file. The -r flag is required to copy a directory.
 
 ```bash
 cp notes.txt backup.txt
-```
+
+### mv
+Moves a file, and because renaming is the same operation, it also renames files.
+
+```bash
+mv oldname.txt newname.txt
+``````
 By Oseghale Akhimien
+
