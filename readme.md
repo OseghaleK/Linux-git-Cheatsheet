@@ -75,7 +75,13 @@ Lists branches, or creates one when you give it a name.
 
 ```bash
 git branch feature-notes
-```````````````````````````
+
+### git checkout
+Switches branches. The -b flag creates and switches in one step.
+
+```bash
+git checkout -b feature-notes
+``````````````````````````````
 By Oseghale Akhimien
 
 
