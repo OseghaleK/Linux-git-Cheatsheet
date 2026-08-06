@@ -57,7 +57,13 @@ Shows which files are modified, staged, and untracked.
 
 ```bash
 git status
-``````````````````
+
+### git add
+Stages changes so they will be included in the next commit.
+
+```bash
+git add readme.md
+`````````````````````
 By Oseghale Akhimien
 
 
