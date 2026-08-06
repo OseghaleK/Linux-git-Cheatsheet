@@ -69,7 +69,13 @@ Saves staged changes to the repository history with a message.
 
 ```bash
 git commit -m "Add chmod command"
-````````````````````````
+
+### git branch
+Lists branches, or creates one when you give it a name.
+
+```bash
+git branch feature-notes
+```````````````````````````
 By Oseghale Akhimien
 
 
